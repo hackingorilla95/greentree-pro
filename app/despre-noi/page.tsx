@@ -2,9 +2,9 @@ import { Shield, Target, Heart, Clock, CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Despre Noi | GreenTree Pro",
+  title: "Despre Noi | Toaletare Copaci Bucuresti",
   description:
-    "Echipa GreenTree Pro - profesioniști cu experiență în toaletare copaci și îngrijire spații verzi. Aflați povestea noastră.",
+    "Echipa Toaletare Copaci Bucuresti - profesioniști cu experiență în toaletare copaci și îngrijire spații verzi. Aflați povestea noastră.",
 };
 
 const values = [
@@ -57,7 +57,7 @@ export default function DespreNoiPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <div className="max-w-3xl">
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 text-balance">
-              Despre GreenTree Pro
+              Despre Toaletare Copaci Bucuresti
             </h1>
             <p className="text-xl text-gray-600 leading-relaxed">
               Suntem o echipă dedicată îngrijirii spațiilor verzi, cu peste 15
@@ -99,7 +99,7 @@ export default function DespreNoiPage() {
             <div className="aspect-[4/3] rounded-2xl bg-gradient-to-br from-primary/20 to-primary/5 overflow-hidden">
               <img
                 src="/copac-galben.jpg"
-                alt="Echipa GreenTree Pro"
+                alt="Echipa Toaletare Copaci Bucuresti"
                 className="rounded-2xl object-cover w-full h-full"
               />
             </div>

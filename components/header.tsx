@@ -24,7 +24,7 @@ export function Header() {
           <Link href="/" className="flex items-center gap-2">
             <TreePine className="h-8 w-8 text-primary" />
             <span className="font-bold text-xl text-gray-900">
-              GreenTree Pro
+              Toaletare Copaci Bucuresti
             </span>
           </Link>
 

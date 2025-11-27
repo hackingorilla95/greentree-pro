@@ -11,7 +11,7 @@ export function Footer() {
             <Link href="/" className="flex items-center gap-2">
               <TreePine className="h-8 w-8 text-primary" />
               <span className="font-bold text-xl text-white">
-                GreenTree Pro
+                Toaletare Copaci Bucuresti
               </span>
             </Link>
             <p className="text-sm leading-relaxed">
@@ -100,8 +100,8 @@ export function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-gray-800 text-sm text-center">
           <p>
-            &copy; {new Date().getFullYear()} GreenTree Pro. Toate drepturile
-            rezervate.
+            &copy; {new Date().getFullYear()} Toaletare Copaci Bucuresti. Toate
+            drepturile rezervate.
           </p>
         </div>
       </div>
