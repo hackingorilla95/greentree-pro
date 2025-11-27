@@ -24,6 +24,10 @@ export const metadata: Metadata = {
   description:
     "Servicii profesionale de toaletare copaci, defrisări, tuns gazon și curățare terenuri în București și împrejurimi.",
   generator: "v0.app",
+  // Google Search Console verification token so the site ownership can be confirmed.
+  verification: {
+    google: "UP__WI8ypjLYjzqZmKA0slQuq8p11Rtqoo5dk2XlFEQ",
+  },
   icons: {
     icon: [
       { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
