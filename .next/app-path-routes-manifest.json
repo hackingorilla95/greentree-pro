@@ -1,0 +1,10 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/despre-noi/page": "/despre-noi",
+  "/galerie/page": "/galerie",
+  "/page": "/",
+  "/robots.txt/route": "/robots.txt",
+  "/servicii/page": "/servicii",
+  "/sitemap.xml/route": "/sitemap.xml"
+}
