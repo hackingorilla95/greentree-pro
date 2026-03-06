@@ -12,6 +12,11 @@ import {
   CheckCircle,
   Star,
 } from "lucide-react";
+import { PhoneCTA } from "@/components/phone-cta";
+
+/* Canonical phone number used site-wide */
+const PHONE_HREF  = "tel:+40725092933";
+const PHONE_LABEL = "0725 092 933";
 
 const services = [
   {
@@ -84,7 +89,7 @@ export default function HomePage() {
   return (
     <div className="flex flex-col overflow-x-hidden">
       {/* Hero Section - Full Screen */}
-      <section className="relative min-h-[100svh] flex items-center bg-gradient-to-b from-gray-50 to-white">
+      <section className="relative min-h-svh flex items-center bg-linear-to-b from-gray-50 to-white">
         {/* Background Pattern */}
         <div
           className="absolute inset-0 opacity-[0.03]"
@@ -117,13 +122,11 @@ export default function HomePage() {
 
               {/* CTA Buttons */}
               <div className="animate-fade-in-up animation-delay-300 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                <a
-                  href="tel:+40725092933"
-                  className="group inline-flex items-center justify-center gap-3 bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-primary-dark transition-all duration-300 hover:scale-[1.02] hover:shadow-lg active:scale-[0.98]"
-                >
-                  <Phone className="h-5 w-5 group-hover:animate-pulse" />
-                  Sunați Acum
-                </a>
+                {/* Primary CTA – fires Google Ads conversion on click */}
+                <PhoneCTA
+                  href={PHONE_HREF}
+                  label="Sunați Acum"
+                />
                 <Link
                   href="/servicii"
                   className="group inline-flex items-center justify-center gap-2 bg-white text-gray-900 px-8 py-4 rounded-xl font-semibold text-lg border-2 border-gray-200 hover:border-primary/30 hover:bg-gray-50 transition-all duration-300"
@@ -154,14 +157,14 @@ export default function HomePage() {
             {/* Right Content - Hero Image with Stats */}
             <div className="relative animate-slide-in-right animation-delay-200">
               {/* Main Image */}
-              <div className="relative aspect-[4/3] lg:aspect-square rounded-3xl overflow-hidden shadow-2xl">
+              <div className="relative aspect-4/3 lg:aspect-square rounded-3xl overflow-hidden shadow-2xl">
                 <img
                   src="/toaletare-copaci.webp"
                   alt="Servicii profesionale de toaletare copaci"
                   className="w-full h-full object-cover"
                 />
                 {/* Overlay gradient */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/20 to-transparent" />
               </div>
 
               {/* Floating Stats Cards */}
@@ -237,7 +240,7 @@ export default function HomePage() {
                 className="group relative bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-1"
               >
                 {/* Service Image */}
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="aspect-4/3 overflow-hidden">
                   {index === 0 && (
                     <img
                       src="/taie-alpin.jpg"
@@ -303,7 +306,7 @@ export default function HomePage() {
             {/* Image Grid */}
             <div className="relative grid grid-cols-2 gap-4">
               <div className="space-y-4">
-                <div className="aspect-[3/4] rounded-2xl overflow-hidden">
+                <div className="aspect-3/4 rounded-2xl overflow-hidden">
                   <img
                     src="/suflat-frunze.jpg"
                     alt="Arborist profesionist"
@@ -326,7 +329,7 @@ export default function HomePage() {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="aspect-[3/4] rounded-2xl overflow-hidden">
+                <div className="aspect-3/4 rounded-2xl overflow-hidden">
                   <img
                     src="/curatare-teren-buruieni.webp"
                     alt="Evacuare deșeuri verzi"
@@ -365,7 +368,7 @@ export default function HomePage() {
                     key={i}
                     className="flex items-center gap-4 p-4 bg-white rounded-xl hover:shadow-md transition-shadow"
                   >
-                    <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <div className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center shrink-0">
                       <CheckCircle className="h-5 w-5 text-primary" />
                     </div>
                     <span className="text-gray-700 font-medium">{benefit}</span>
@@ -373,13 +376,11 @@ export default function HomePage() {
                 ))}
               </div>
 
-              <a
-                href="tel:+40700000000"
-                className="group inline-flex items-center gap-3 bg-primary text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-primary-dark transition-all duration-300 hover:scale-[1.02] hover:shadow-lg"
-              >
-                <Phone className="h-5 w-5" />
-                Solicitați o Evaluare Gratuită
-              </a>
+              {/* Secondary CTA – also tracked as conversion */}
+              <PhoneCTA
+                href={PHONE_HREF}
+                label="Solicitați o Evaluare Gratuită"
+              />
             </div>
           </div>
         </div>
@@ -453,14 +454,13 @@ export default function HomePage() {
             rapide și profesionale în București și împrejurimi.
           </p>
 
+          {/* Final CTA – largest button, xl size for high click-through */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="tel:+40700000000"
-              className="group inline-flex items-center justify-center gap-3 bg-primary text-white px-10 py-5 rounded-xl font-bold text-xl hover:bg-primary-dark transition-all duration-300 hover:scale-[1.02] hover:shadow-2xl active:scale-[0.98]"
-            >
-              <Phone className="h-6 w-6 group-hover:animate-pulse" />
-              0725092933
-            </a>
+            <PhoneCTA
+              href={PHONE_HREF}
+              label={PHONE_LABEL}
+              size="xl"
+            />
           </div>
         </div>
       </section>
